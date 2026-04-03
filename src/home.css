@@ -1,0 +1,71 @@
+.home-container{
+  width:100%;
+  text-align:center;
+}
+
+/* Hero Banner */
+
+.hero{
+  background: linear-gradient(120deg,#ff7e5f,#feb47b);
+  color:white;
+  padding:80px 20px;
+}
+
+.hero h1{
+  font-size:40px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:18px;
+  margin-bottom:25px;
+}
+
+.hero button{
+  padding:12px 25px;
+  font-size:16px;
+  border:none;
+  border-radius:6px;
+  background:white;
+  color:#ff7e5f;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.hero button:hover{
+  background:#f3f3f3;
+  transform:scale(1.05);
+}
+
+/* Offer Section */
+
+.offers{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  margin-top:50px;
+  flex-wrap:wrap;
+  padding:20px;
+}
+
+.offer-card{
+  width:260px;
+  padding:25px;
+  border-radius:10px;
+  background:white;
+  border:1px solid #ddd;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.offer-card:hover{
+  transform:translateY(-5px);
+}
+
+.offer-card h2{
+  margin-bottom:10px;
+}
+
+.offer-card p{
+  color:#555;
+}

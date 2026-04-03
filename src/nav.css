@@ -1,0 +1,23 @@
+nav{
+  background:#222;
+  color:white;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:22px;
+}
+
+.links a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+  font-size:18px;
+}
+
+.links a:hover{
+  color:orange;
+}
